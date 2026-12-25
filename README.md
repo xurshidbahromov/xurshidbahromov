@@ -1,15 +1,15 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=5">
-    <img src="./header-dark.svg?v=5" width="100%" alt="Xurshid Bahromov — Full-Stack Software & AI/ML Engineer" />
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=6">
+    <img src="./header-dark.svg?v=6" width="100%" alt="Xurshid Bahromov — Full-Stack Software & AI/ML Engineer" />
   </picture>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="./blueprint.svg?v=3" width="100%" alt="AI & Machine Learning · Core Proficiency" />
+  <img src="./blueprint.svg?v=4" width="100%" alt="AI & Machine Learning · Core Proficiency" />
 </div>
 
 <br>
@@ -25,7 +25,7 @@
 <br>
 
 <div align="center">
-  <img src="./work.svg?v=1" width="100%" alt="Selected Work" />
+  <img src="./work.svg?v=2" width="100%" alt="Selected Work" />
 </div>
 
 <div align="center">
@@ -40,16 +40,14 @@
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=xurshidbahromov&theme=dark&background=0D1117&border=21262D&border_radius=6&stroke=21262D&ring=3DD68C&fire=3DD68C&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=3DD68C&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
+  <img src="./winter-bar.svg?v=1" width="100%" alt="Contribution Snake" />
 </div>
-
-<br>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake.svg?v=3">
-    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake.svg?v=4">
+    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/github-contribution-grid-snake-dark.svg?v=4" width="100%">
   </picture>
 </div>
 

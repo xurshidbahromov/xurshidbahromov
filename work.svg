@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" fill="none">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -6,55 +6,56 @@
     </style>
   </defs>
 
-  <!-- Unified 3x2 Architectural Grid Frame -->
-  <rect x="0.5" y="0.5" width="859" height="239" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
-  <rect x="1" y="1" width="858" height="42" rx="5" fill="#11161E"/>
-  <line x1="1" y1="43" x2="859" y2="43" stroke="#21262D" stroke-width="1"/>
+  <rect x="0.5" y="12.5" width="859" height="239" rx="6" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="1" y="13" width="858" height="42" rx="5" fill="#11161E"/>
+  <line x1="1" y1="55" x2="859" y2="55" stroke="#21262D" stroke-width="1"/>
 
-  <rect x="18" y="11" width="20" height="20" rx="2.5" fill="#3DD68C"/><g shape-rendering="crispEdges"><rect x="21.80" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="14.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="16.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="17.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="21.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="22.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="24.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="24.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="24.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="24.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="24.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="24.10" width="1.55" height="1.55" fill="#0D1117"/></g>
-  <text x="48" y="26" class="mono" font-size="12" font-weight="600" fill="#F0F6FC">SELECTED WORK</text>
-  <text x="838" y="25" text-anchor="end" class="mono" font-size="10.5" fill="#484F58">03 // 6 PROJECTS</text>
+  <g shape-rendering="crispEdges"><rect x="18" y="9" width="78" height="6" fill="#F0F6FC"/><rect x="18" y="15" width="78" height="2" fill="#8B949E" opacity="0.55"/><rect x="30" y="6" width="36" height="9" fill="#F0F6FC"/><rect x="30" y="15" width="36" height="2" fill="#8B949E" opacity="0.55"/><rect x="264" y="9" width="60" height="6" fill="#F0F6FC"/><rect x="264" y="15" width="60" height="2" fill="#8B949E" opacity="0.55"/><rect x="558" y="9" width="96" height="6" fill="#F0F6FC"/><rect x="558" y="15" width="96" height="2" fill="#8B949E" opacity="0.55"/><rect x="582" y="6" width="42" height="9" fill="#F0F6FC"/><rect x="582" y="15" width="42" height="2" fill="#8B949E" opacity="0.55"/><rect x="756" y="9" width="72" height="6" fill="#F0F6FC"/><rect x="756" y="15" width="72" height="2" fill="#8B949E" opacity="0.55"/></g>
 
-  <!-- Crisp Internal Grid Lines -->
-  <line x1="286" y1="43" x2="286" y2="239" stroke="#21262D" stroke-width="1"/>
-  <line x1="573" y1="43" x2="573" y2="239" stroke="#21262D" stroke-width="1"/>
-  <line x1="1" y1="141" x2="859" y2="141" stroke="#21262D" stroke-width="1"/>
+  <rect x="18" y="23" width="20" height="20" rx="2.5" fill="#3DD68C"/><g shape-rendering="crispEdges"><rect x="21.80" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="26.80" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="28.35" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="29.90" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="33.00" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="34.55" width="1.55" height="1.55" fill="#0D1117"/><rect x="21.80" y="36.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="23.35" y="36.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="24.90" y="36.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="29.55" y="36.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="31.10" y="36.10" width="1.55" height="1.55" fill="#0D1117"/><rect x="32.65" y="36.10" width="1.55" height="1.55" fill="#0D1117"/></g>
+  <text x="48" y="38" class="mono" font-size="12" font-weight="600" fill="#F0F6FC">SELECTED WORK</text>
+  <g shape-rendering="crispEdges"><rect x="718.4" y="18.0" width="2.8" height="2.8" fill="#F0F6FC"/><rect x="715.6" y="20.8" width="2.8" height="2.8" fill="#F0F6FC"/><rect x="718.4" y="20.8" width="2.8" height="2.8" fill="#196144"/><rect x="721.2" y="20.8" width="2.8" height="2.8" fill="#196144"/><rect x="715.6" y="23.6" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="23.6" width="2.8" height="2.8" fill="#196144"/><rect x="721.2" y="23.6" width="2.8" height="2.8" fill="#196144"/><rect x="712.8" y="26.4" width="2.8" height="2.8" fill="#F0F6FC"/><rect x="715.6" y="26.4" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="26.4" width="2.8" height="2.8" fill="#196144"/><rect x="721.2" y="26.4" width="2.8" height="2.8" fill="#196144"/><rect x="724.0" y="26.4" width="2.8" height="2.8" fill="#196144"/><rect x="712.8" y="29.2" width="2.8" height="2.8" fill="#196144"/><rect x="715.6" y="29.2" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="29.2" width="2.8" height="2.8" fill="#F0F6FC"/><rect x="721.2" y="29.2" width="2.8" height="2.8" fill="#196144"/><rect x="724.0" y="29.2" width="2.8" height="2.8" fill="#196144"/><rect x="710.0" y="32.0" width="2.8" height="2.8" fill="#F0F6FC"/><rect x="712.8" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="715.6" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="721.2" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="724.0" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="726.8" y="32.0" width="2.8" height="2.8" fill="#196144"/><rect x="710.0" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="712.8" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="715.6" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="721.2" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="724.0" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="726.8" y="34.8" width="2.8" height="2.8" fill="#196144"/><rect x="718.4" y="37.6" width="2.8" height="2.8" fill="#484F58"/><rect x="718.4" y="40.4" width="2.8" height="2.8" fill="#484F58"/></g>
+  <text x="838" y="37" text-anchor="end" class="mono" font-size="10.5" fill="#484F58">03 // 6 PROJECTS</text>
+
+  <line x1="286" y1="55" x2="286" y2="251" stroke="#21262D" stroke-width="1"/>
+  <line x1="573" y1="55" x2="573" y2="251" stroke="#21262D" stroke-width="1"/>
+  <line x1="1" y1="153" x2="859" y2="153" stroke="#21262D" stroke-width="1"/>
 
   
-  <text x="20" y="72" class="mono" font-size="10.5" fill="#484F58">01</text>
-  <text x="42" y="72" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">iNazarot</text>
-  <rect x="216" y="65" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="229" y="72" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
-  <text x="20" y="97" class="sans" font-size="12" fill="#8B949E">AI-powered ERP platform</text>
-  <text x="20" y="120" class="mono" font-size="10.5" fill="#6E7681">Next.js · TypeScript · AI</text>
-  <text x="306" y="72" class="mono" font-size="10.5" fill="#484F58">02</text>
-  <text x="328" y="72" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Bobur Academy</text>
-  <rect x="502" y="65" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="515" y="72" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
-  <text x="306" y="97" class="sans" font-size="12" fill="#8B949E">Education platform + Telegram bot</text>
-  <text x="306" y="120" class="mono" font-size="10.5" fill="#6E7681">React · Node.js · Bot API</text>
-  <text x="592" y="72" class="mono" font-size="10.5" fill="#484F58">03</text>
-  <text x="614" y="72" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Prism IT</text>
-  <rect x="788" y="65" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="801" y="72" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
-  <text x="592" y="97" class="sans" font-size="12" fill="#8B949E">Global IT corporate website</text>
-  <text x="592" y="120" class="mono" font-size="10.5" fill="#6E7681">Next.js · TypeScript</text>
-  <text x="20" y="170" class="mono" font-size="10.5" fill="#484F58">04</text>
-  <text x="42" y="170" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Promax Edu</text>
-  <rect x="216" y="163" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="229" y="170" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
-  <text x="20" y="195" class="sans" font-size="12" fill="#8B949E">Education management system</text>
-  <text x="20" y="218" class="mono" font-size="10.5" fill="#6E7681">TypeScript · Full-Stack</text>
-  <text x="306" y="170" class="mono" font-size="10.5" fill="#484F58">05</text>
-  <text x="328" y="170" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">CoForge</text>
-  <rect x="502" y="163" width="7" height="7" fill="none" stroke="#8B949E" stroke-width="1.2" shape-rendering="crispEdges"/>
-  <text x="515" y="170" class="mono" font-size="10" fill="#8B949E">WIP</text>
-  <text x="306" y="195" class="sans" font-size="12" fill="#8B949E">AI career accelerator</text>
-  <text x="306" y="218" class="mono" font-size="10.5" fill="#6E7681">TypeScript · AI Agents</text>
-  <text x="592" y="170" class="mono" font-size="10.5" fill="#484F58">06</text>
-  <text x="614" y="170" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">GitCore AML</text>
-  <rect x="788" y="163" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="801" y="170" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
-  <text x="592" y="195" class="sans" font-size="12" fill="#8B949E">Applied ML experimentation UI</text>
-  <text x="592" y="218" class="mono" font-size="10.5" fill="#6E7681">Python · ML · Web</text>
+  <text x="20" y="84" class="mono" font-size="10.5" fill="#484F58">01</text>
+  <text x="42" y="84" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">iNazarot</text>
+  <rect x="216" y="77" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="229" y="84" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
+  <text x="20" y="109" class="sans" font-size="12" fill="#8B949E">AI-powered ERP platform</text>
+  <text x="20" y="132" class="mono" font-size="10.5" fill="#6E7681">Next.js · TypeScript · AI</text>
+  <text x="306" y="84" class="mono" font-size="10.5" fill="#484F58">02</text>
+  <text x="328" y="84" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Bobur Academy</text>
+  <rect x="502" y="77" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="515" y="84" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
+  <text x="306" y="109" class="sans" font-size="12" fill="#8B949E">Education platform + Telegram bot</text>
+  <text x="306" y="132" class="mono" font-size="10.5" fill="#6E7681">React · Node.js · Bot API</text>
+  <text x="592" y="84" class="mono" font-size="10.5" fill="#484F58">03</text>
+  <text x="614" y="84" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Prism IT</text>
+  <rect x="788" y="77" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="801" y="84" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
+  <text x="592" y="109" class="sans" font-size="12" fill="#8B949E">Global IT corporate website</text>
+  <text x="592" y="132" class="mono" font-size="10.5" fill="#6E7681">Next.js · TypeScript</text>
+  <text x="20" y="182" class="mono" font-size="10.5" fill="#484F58">04</text>
+  <text x="42" y="182" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">Promax Edu</text>
+  <rect x="216" y="175" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="229" y="182" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
+  <text x="20" y="207" class="sans" font-size="12" fill="#8B949E">Education management system</text>
+  <text x="20" y="230" class="mono" font-size="10.5" fill="#6E7681">TypeScript · Full-Stack</text>
+  <text x="306" y="182" class="mono" font-size="10.5" fill="#484F58">05</text>
+  <text x="328" y="182" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">CoForge</text>
+  <rect x="502" y="175" width="7" height="7" fill="none" stroke="#8B949E" stroke-width="1.2" shape-rendering="crispEdges"/>
+  <text x="515" y="182" class="mono" font-size="10" fill="#8B949E">WIP</text>
+  <text x="306" y="207" class="sans" font-size="12" fill="#8B949E">AI career accelerator</text>
+  <text x="306" y="230" class="mono" font-size="10.5" fill="#6E7681">TypeScript · AI Agents</text>
+  <text x="592" y="182" class="mono" font-size="10.5" fill="#484F58">06</text>
+  <text x="614" y="182" class="sans" font-size="14" font-weight="600" fill="#F0F6FC">GitCore AML</text>
+  <rect x="788" y="175" width="7" height="7" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="801" y="182" class="mono" font-size="10" fill="#3DD68C">LIVE</text>
+  <text x="592" y="207" class="sans" font-size="12" fill="#8B949E">Applied ML experimentation UI</text>
+  <text x="592" y="230" class="mono" font-size="10.5" fill="#6E7681">Python · ML · Web</text>
 </svg>

@@ -45,9 +45,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-light.svg">
-    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-light.svg?v=2">
+    <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/xurshidbahromov/xurshidbahromov/output/snake-winter-dark.svg?v=2" width="100%">
   </picture>
 </div>
 

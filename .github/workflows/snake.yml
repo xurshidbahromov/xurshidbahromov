@@ -2,43 +2,44 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *" 
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
-    permissions: 
+    permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Generate Snake
+      - name: Generate Winter-Mint Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#0D1117&color_dots=#ebedf0,#a7f3d0,#6ee7b7,#34d399,#10b981
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#F0F6FC&color_dots=#161b22,#0e3a29,#196144,#279b6b,#3dd68c
 
-      - name: Slow down the Snake
+      - name: Tune Snake Speed (Smooth & Lively)
         run: |
           python3 -c "
           import re
           for f in ['dist/github-contribution-grid-snake.svg', 'dist/github-contribution-grid-snake-dark.svg']:
               content = open(f, 'r').read()
+              content = re.sub(r'([0-9]+)ms', lambda m: '55000ms' if int(m.group(1)) >= 10000 else m.group(0), content)
               with open(f, 'w') as out:
-                  out.write(re.sub(r'[0-9]+ms', '240000ms', content))
+                  out.write(content)
           "
 
-      - name: Push to branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

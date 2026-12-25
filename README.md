@@ -1,15 +1,15 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=4">
-    <img src="./header-dark.svg?v=4" width="100%" alt="Xurshid Bahromov — Full-Stack Software & AI/ML Engineer" />
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg?v=5">
+    <img src="./header-dark.svg?v=5" width="100%" alt="Xurshid Bahromov — Full-Stack Software & AI/ML Engineer" />
   </picture>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="./blueprint.svg?v=2" width="100%" alt="AI & Machine Learning · Core Proficiency" />
+  <img src="./blueprint.svg?v=3" width="100%" alt="AI & Machine Learning · Core Proficiency" />
 </div>
 
 <br>

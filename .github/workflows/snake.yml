@@ -33,7 +33,7 @@ jobs:
           import re
           for f in ['dist/snake-winter-light.svg', 'dist/snake-winter-dark.svg']:
               content = open(f, 'r').read()
-              content = re.sub(r'([0-9]+)ms', lambda m: '55000ms' if int(m.group(1)) >= 10000 else m.group(0), content)
+              content = re.sub(r'([0-9]+)ms', lambda m: '180000ms' if int(m.group(1)) >= 10000 else m.group(0), content)
               with open(f, 'w') as out:
                   out.write(content)
           "

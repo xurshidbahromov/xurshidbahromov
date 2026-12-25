@@ -1,35 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="142" viewBox="0 0 860 142" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="202" viewBox="0 0 860 202" fill="none">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      .cursor { animation: blink 1.15s steps(1) infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
     </style>
   </defs>
 
-  <!-- Seamless GitHub Surface -->
-  <rect width="860" height="142" fill="#FFFFFF"/>
+  <!-- Crisp Architectural Frame (Strict 3-Tone Palette, Zero Gradients) -->
+  <rect x="0.5" y="0.5" width="859" height="201" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Signature Solid Mint Pixel Emblem: "X" -->
-  <rect x="0" y="20" width="88" height="88" rx="8" fill="#3DD68C"/>
+  <!-- Subtle Corner Registration Ticks -->
+  <path d="M 10 14 h 6 M 13 11 v 6" stroke="#8C959F" stroke-width="1"/>
+  <path d="M 844 14 h 6 M 847 11 v 6" stroke="#8C959F" stroke-width="1"/>
+
+  <!-- Left Solid Mint Pixel Emblem -->
+  <rect x="24" y="28" width="92" height="92" rx="6" fill="#3DD68C"/>
   <g shape-rendering="crispEdges">
-    <rect x="16" y="36" width="8" height="8" fill="#0D1117"/><rect x="24" y="36" width="8" height="8" fill="#0D1117"/><rect x="56" y="36" width="8" height="8" fill="#0D1117"/><rect x="64" y="36" width="8" height="8" fill="#0D1117"/><rect x="16" y="44" width="8" height="8" fill="#0D1117"/><rect x="24" y="44" width="8" height="8" fill="#0D1117"/><rect x="56" y="44" width="8" height="8" fill="#0D1117"/><rect x="64" y="44" width="8" height="8" fill="#0D1117"/><rect x="24" y="52" width="8" height="8" fill="#0D1117"/><rect x="32" y="52" width="8" height="8" fill="#0D1117"/><rect x="48" y="52" width="8" height="8" fill="#0D1117"/><rect x="56" y="52" width="8" height="8" fill="#0D1117"/><rect x="32" y="60" width="8" height="8" fill="#0D1117"/><rect x="40" y="60" width="8" height="8" fill="#0D1117"/><rect x="48" y="60" width="8" height="8" fill="#0D1117"/><rect x="24" y="68" width="8" height="8" fill="#0D1117"/><rect x="32" y="68" width="8" height="8" fill="#0D1117"/><rect x="48" y="68" width="8" height="8" fill="#0D1117"/><rect x="56" y="68" width="8" height="8" fill="#0D1117"/><rect x="16" y="76" width="8" height="8" fill="#0D1117"/><rect x="24" y="76" width="8" height="8" fill="#0D1117"/><rect x="56" y="76" width="8" height="8" fill="#0D1117"/><rect x="64" y="76" width="8" height="8" fill="#0D1117"/><rect x="16" y="84" width="8" height="8" fill="#0D1117"/><rect x="24" y="84" width="8" height="8" fill="#0D1117"/><rect x="56" y="84" width="8" height="8" fill="#0D1117"/><rect x="64" y="84" width="8" height="8" fill="#0D1117"/>
+    <rect x="42" y="46" width="8" height="8" fill="#0D1117"/><rect x="50" y="46" width="8" height="8" fill="#0D1117"/><rect x="82" y="46" width="8" height="8" fill="#0D1117"/><rect x="90" y="46" width="8" height="8" fill="#0D1117"/><rect x="42" y="54" width="8" height="8" fill="#0D1117"/><rect x="50" y="54" width="8" height="8" fill="#0D1117"/><rect x="82" y="54" width="8" height="8" fill="#0D1117"/><rect x="90" y="54" width="8" height="8" fill="#0D1117"/><rect x="50" y="62" width="8" height="8" fill="#0D1117"/><rect x="58" y="62" width="8" height="8" fill="#0D1117"/><rect x="74" y="62" width="8" height="8" fill="#0D1117"/><rect x="82" y="62" width="8" height="8" fill="#0D1117"/><rect x="58" y="70" width="8" height="8" fill="#0D1117"/><rect x="66" y="70" width="8" height="8" fill="#0D1117"/><rect x="74" y="70" width="8" height="8" fill="#0D1117"/><rect x="50" y="78" width="8" height="8" fill="#0D1117"/><rect x="58" y="78" width="8" height="8" fill="#0D1117"/><rect x="74" y="78" width="8" height="8" fill="#0D1117"/><rect x="82" y="78" width="8" height="8" fill="#0D1117"/><rect x="42" y="86" width="8" height="8" fill="#0D1117"/><rect x="50" y="86" width="8" height="8" fill="#0D1117"/><rect x="82" y="86" width="8" height="8" fill="#0D1117"/><rect x="90" y="86" width="8" height="8" fill="#0D1117"/><rect x="42" y="94" width="8" height="8" fill="#0D1117"/><rect x="50" y="94" width="8" height="8" fill="#0D1117"/><rect x="82" y="94" width="8" height="8" fill="#0D1117"/><rect x="90" y="94" width="8" height="8" fill="#0D1117"/>
   </g>
 
-  <!-- Primary Editorial Typography -->
-  <text x="114" y="54" class="sans" font-size="32" font-weight="700" fill="#1F2328" letter-spacing="-0.8">Xurshid Bahromov</text>
-  <text x="114" y="80" class="sans" font-size="14.5" font-weight="400" fill="#656D76">Software &amp; AI Engineer — INHA University, Tashkent</text>
+  <!-- Vertical Architectural Divider -->
+  <line x1="140" y1="22" x2="140" y2="128" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Minimal Single-Line Terminal Prompt -->
-  <text x="114" y="105" class="mono" font-size="12.5">
-    <tspan fill="#1A7F37" font-weight="600">xurshid@github</tspan><tspan fill="#8C959F">:~$ </tspan><tspan fill="#24292F">building full-stack &amp; ai-native software </tspan><tspan fill="#3DD68C" class="cursor">█</tspan>
+  <!-- Main Editorial Identity -->
+  <text x="164" y="61" class="sans" font-size="33" font-weight="700" fill="#1F2328" letter-spacing="-0.8">Xurshid Bahromov</text>
+  <text x="164" y="86" class="mono" font-size="13" fill="#57606A">Full-Stack Software &amp; AI Engineer</text>
+
+  <!-- Top-Right Quiet Live Pixel Status -->
+  <rect x="724" y="42" width="8" height="8" fill="#3DD68C" shape-rendering="crispEdges"/>
+  <text x="740" y="50" class="mono" font-size="11.5" fill="#57606A">open to work</text>
+  <text x="836" y="72" text-anchor="end" class="mono" font-size="10.5" fill="#8C959F">SYS // 2026</text>
+
+  <!-- Spec Strip (3 Clean Monospace Columns) -->
+  <line x1="164" y1="100" x2="836" y2="100" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="164" y="119" class="mono" font-size="11.5">
+    <tspan fill="#8C959F">EDU </tspan><tspan fill="#24292F">INHA Univ · 3.8 GPA</tspan>
+  </text>
+  <text x="412" y="119" class="mono" font-size="11.5">
+    <tspan fill="#8C959F">BASE </tspan><tspan fill="#24292F">Tashkent, UZ</tspan>
+  </text>
+  <text x="614" y="119" class="mono" font-size="11.5">
+    <tspan fill="#8C959F">FOCUS </tspan><tspan fill="#24292F">AI-Native &amp; Web</tspan>
   </text>
 
-  <!-- Quiet Pixel Status Indicator (Top Right) -->
-  <rect x="748" y="37" width="8" height="8" fill="#3DD68C" shape-rendering="crispEdges"/>
-  <text x="764" y="45" class="mono" font-size="12" fill="#656D76">open to work</text>
+  <!-- Bottom Integrated Terminal Bar -->
+  <rect x="1" y="148" width="858" height="53" rx="5" fill="#F6F8FA"/>
+  <line x1="1" y1="148" x2="859" y2="148" stroke="#D0D7DE" stroke-width="1"/>
 
-  <!-- Crisp Hairline Divider -->
-  <line x1="0" y1="136" x2="860" y2="136" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="24" y="179" class="mono" font-size="12.5">
+    <tspan fill="#1A7F37" font-weight="600">xurshid@github</tspan><tspan fill="#8C959F">:~$ </tspan><tspan fill="#24292F">./build --stack=nextjs,fastapi --ai=prompt,context,mcp,rag </tspan><tspan fill="#3DD68C" class="cursor">█</tspan>
+  </text>
+
+  <rect x="744" y="164" width="92" height="22" rx="3" fill="#FFFFFF" stroke="#AFB8C1" stroke-width="1"/>
+  <text x="790" y="179" text-anchor="middle" class="mono" font-size="10.5" fill="#57606A">READY [0]</text>
 </svg>
